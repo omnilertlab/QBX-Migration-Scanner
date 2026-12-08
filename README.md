@@ -58,7 +58,9 @@ The compact summary goes to the server console (max 5 matches per resource); the
 - The scanner cannot verify whether `qbx_core` v1.24.1's `convertqbinventory` works on your data — that command is brand new (30 Oct 2026) with no field reports yet. Test it on a staging server first.
 - **Not yet verified on a live FiveM server** — the matcher and report logic are covered by fixture tests (below); the FiveM-native glue (`LoadResourceFile`, `GetNumResources`, `SaveResourceFile`, `qbxscan` command registration) is untested live.
 
-## Upgrade: QBX Migration Toolkit — $19–25
+## Upgrade: QBX Migration Toolkit — $24.99
+
+**[Buy QBX Migration Toolkit ($24.99)](https://buy.polar.sh/polar_cl_QOwBZNTn3BBlm7rpiX2cSAh5Y9A4N2WQSytFh2TQFl0)** — instant download, no waiting on marketplace review. Also on the storefront: [games.omnilert.tech](https://games.omnilert.tech/).
 
 The scanner tells you what is broken. The Full Toolkit fixes it:
 
